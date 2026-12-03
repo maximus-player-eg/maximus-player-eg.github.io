@@ -1,0 +1,7 @@
+{
+  "versionCode": 70,
+  "versionName": "0.17.2",
+  "url": "https://drive.google.com/file/d/17xUmhsficV16yTbJA625b7UgrWH3dazp/view?usp=sharing",
+  "notes_ar": "في 0.17.2: إصلاح تجمّد الفيديو لما تخرج من التطبيق وترجع له، وودجت الموسيقى بقى بيفتح المشغل، وشيلنا الإعلانات من جوه المشغل.",
+  "notes_en": "In 0.17.2: fixed the video freezing when you leave the app and come back, the music widget now opens the player, and ads were removed from inside the player."
+}
