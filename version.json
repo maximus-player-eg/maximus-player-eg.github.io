@@ -2,6 +2,6 @@
   "versionCode": 81,
   "versionName": "0.17.13",
   "url": "https://drive.google.com/file/d/1FgS3iVrit4GN3cf27YfI64lB77deLxU6/view?usp=sharing",
-  "notes_ar": "في 0.17.2: إصلاح تجمّد الفيديو لما تخرج من التطبيق وترجع له، وودجت الموسيقى بقى بيفتح المشغل، وشيلنا الإعلانات من جوه المشغل.",
-  "notes_en": "In 0.17.2: fixed the video freezing when you leave the app and come back, the music widget now opens the player, and ads were removed from inside the player."
+  "notes_ar": "أزرار تحكم جديدة لشريط الموسيقى والفيديو العائم: تختار تظهر فوق أي تطبيق أو على الشاشة الرئيسية بس. زرار الإخفاء بقى جنب الـX، والإخفاء والظهور أسرع بكتير. وإصلاح إن التطبيق كان بيرجع من الأول لوحده وهو شغال.",
+  "notes_en": "New visibility switches for the floating music bar and video: show over any app, or on the home screen only. The hide button now sits beside the X, and hiding/showing is much faster. Fixed the app restarting from the beginning while playing."
 }
